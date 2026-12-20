@@ -1,27 +1,106 @@
-<h1 align="center">Hi 👋, I'm Hitesh Lokhande</h1>
-<h3 align="center">Junior DevOps Engineer | AWS & Cloud Enthusiast | Docker | Linux | CI/CD</h3>
+# 👋 Hi, I'm Hitesh Lokhande
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hiteshlokhande07&label=Profile%20views&color=0e75b6&style=flat" alt="hiteshlokhande07" /> </p>
+### 🚀 Junior DevOps Engineer | AWS & Cloud Enthusiast | Docker | Linux | CI/CD
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hiteshlokhande07" alt="hiteshlokhande07" /></a> </p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Junior+DevOps+Engineer;Learning+AWS+%26+Cloud+Computing;Building+Docker+Projects;Exploring+CI%2FCD+%26+Automation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Junior+DevOps+Engineer;Learning+AWS+%26+Cloud+Computing;Building+Docker+Projects;Exploring+CI%2FCD+%26+Automation)" alt="Typing SVG" /> \</p>
 
-- 🌱 I’m currently learning **AWS And Devops**
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=hiteshlokhande07&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=hiteshlokhande07\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/hiteshlokhande07?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/hiteshlokhande07?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />   \<img src="[https://img.shields.io/badge/Focus-DevOps%20%26%20Cloud-orange?style=for-the-badge](https://img.shields.io/badge/Focus-DevOps%20%26%20Cloud-orange?style=for-the-badge)" alt="Focus" /> \</p>
 
-- 💬 Ask me about **I'm a Junior DevOps Engineer passionate about Cloud Computing, AWS, and DevOps technologies. Currently learning and working with AWS, Docker, Linux, Git, GitHub, and CI/CD tools. I enjoy building hands-on projects, exploring cloud infrastructure, and learning how to automate deployment workflows. I'm continuously improving my technical skills by working on real-world DevOps projects and exploring new technologies. **Currently focusing on:** - AWS Cloud Services - Docker & Containerization - Linux & Shell Scripting - Git & GitHub - CI/CD Pipelines - Cloud Infrastructure & Automation Always learning, building, and growing in the world of DevOps! 🚀**
+---
 
-- 📫 How to reach me **hiteshlokhande2@gmail.com**
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/hitesh lokhande" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hitesh lokhande" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/hiteshlokhande" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hiteshlokhande" height="30" width="40" /></a>
-</p>
+I'm a Junior DevOps Engineer passionate about Cloud Computing, AWS, Docker, Linux, and automation.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> </p>
+I enjoy learning by building hands-on projects, experimenting with cloud infrastructure, and understanding how applications are deployed, managed, and monitored.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hiteshlokhande07&show_icons=true&locale=en&layout=compact" alt="hiteshlokhande07" /></p>
+- 🔭 Currently building hands-on **Docker & DevOps projects**
+- ☁️ Learning **AWS Cloud Services**
+- 🐳 Practicing **Docker, Containers, Images & Networking**
+- 🐧 Improving my **Linux & Shell Scripting** skills
+- ⚙️ Exploring **CI/CD pipelines and automation**
+- 🎯 Goal: Become a skilled Cloud & DevOps Engineer
+- 📫 Email: [**hiteshlokhande2@gmail.com**](mailto\:hiteshlokhande2@gmail.com)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hiteshlokhande07&show_icons=true&locale=en" alt="hiteshlokhande07" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hiteshlokhande07&" alt="hiteshlokhande07" /></p>
+## 🛠️ Tech Stack & Tools
+
+### ☁️ Cloud & Infrastructure
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx](https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx)" alt="Cloud and infrastructure tools" /> \</p>
+
+### 🐧 Operating Systems & Scripting
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,bash,ubuntu](https://skillicons.dev/icons?i=linux,bash,ubuntu)" alt="Operating systems and scripting" /> \</p>
+
+### 🔧 DevOps & Version Control
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,githubactions,jenkins,grafana](https://skillicons.dev/icons?i=git,github,githubactions,jenkins,grafana)" alt="DevOps tools" /> \</p>
+
+### 💻 Programming & Databases
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql,postgresql](https://skillicons.dev/icons?i=python,mysql,postgresql)" alt="Programming and databases" /> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+Here are some hands-on projects I'm building to improve my DevOps and infrastructure skills.
+
+\<table> \<tr> \<td width="50%"> \<h3 align="center">🐳 Docker Task Flow\</h3> \<p align="center"> A containerized task management application demonstrating multi-container architecture and container-to-container communication. \</p> \<p align="center"> \<a href="[https://github.com/Hiteshlokhande07/docker-task-flow](https://github.com/Hiteshlokhande07/docker-task-flow)">View Project →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">📦 Docker StockMaster\</h3> \<p align="center"> A containerized stock management application with database connectivity and application health monitoring. \</p> \<p align="center"> \<a href="[https://github.com/Hiteshlokhande07/docker-stockmaster](https://github.com/Hiteshlokhande07/docker-stockmaster)">View Project →\</a> \</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">📊 InfraWatch\</h3> \<p align="center"> A hands-on infrastructure monitoring project focused on understanding application and infrastructure health. \</p> \<p align="center"> \<a href="[https://github.com/Hiteshlokhande07/infrawatch](https://github.com/Hiteshlokhande07/infrawatch)">View Project →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">🌐 More Projects Coming Soon\</h3> \<p align="center"> Continuously learning, experimenting, and building practical DevOps projects. \</p> \<p align="center"> \<a href="[https://github.com/Hiteshlokhande07?tab=repositories](https://github.com/Hiteshlokhande07?tab=repositories)">Explore All Repositories →\</a> \</p> \</td> \</tr> \</table>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=hiteshlokhande07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-stats-extended.vercel.app/api?username=hiteshlokhande07\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=hiteshlokhande07&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=hiteshlokhande07\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top programming languages" />
+\</p>
+
+### ⭐ Contribution Streak
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com/?user=hiteshlokhande07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=hiteshlokhande07\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
+
+### 📈 Contribution Activity & Commit Graph
+
+\<p align="center">
+&#x20; \<a href="[https://gitshine.com/stats/hiteshlokhande07](https://gitshine.com/stats/hiteshlokhande07)">
+&#x20;   \<img width="95%" src="[https://gitshine.com/card/hiteshlokhande07](https://gitshine.com/card/hiteshlokhande07)" alt="GitHub contribution activity and statistics" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=hiteshlokhande07&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=hiteshlokhande07\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub trophies" />
+\</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/hiteshlokhande](https://linkedin.com/in/hiteshlokhande)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:hiteshlokhande2\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Hiteshlokhande07](https://github.com/Hiteshlokhande07)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>💡 Learn • Build • Automate • Repeat\</b>
+&#x20; \<br/>
+&#x20; \<i>Always learning and building something new in the world of DevOps! 🚀\</i>
+\</p>
