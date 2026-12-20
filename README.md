@@ -33,21 +33,22 @@
 </p>
 
 
-## 🛠️ Languages & Tools
+## 🧰 Toolbox
 
-<h3 align="center">DevOps & Cloud</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
-
+  <img src="https://skillicons.dev/icons?i=linux,bash,git&theme=dark" alt="Languages"><br>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible&theme=dark" alt="Cloud and infrastructure"><br>
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,prometheus,grafana,nginx&theme=dark" alt="CI/CD and observability"><br>
 </p>
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
+## 📊 Contribution graph, played back by a snake
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/LondheShubham153/LondheShubham153/output/github-snake-dark.svg">
+  </picture>
 </p>
 
 
