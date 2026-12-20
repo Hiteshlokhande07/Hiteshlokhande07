@@ -1,13 +1,10 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Hitesh Lokhande</h1>
-<h3 align="center">Junior Devops Engineer</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Hitesh%20Lokhande&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Junior%20Devops%20Engineer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Hiteshlokhande07">
     <img src="https://komarev.com/ghpvc/?username=Hiteshlokhande07&label=Profile%20views&color=00FFFF&style=flat-square" alt="Hiteshlokhande07's profile views" />
   </a>
 </p>
-
-<img src="none" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - I'm a Junior DevOps Engineer passionate about AWS, Cloud Computing, and Automation. Currently exploring Docker, Linux, CI/CD, and cloud technologies while building hands-on projects and continuously expanding my skills. 🚀
@@ -33,9 +30,6 @@
 </p>
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=Hiteshlokhande07&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Hitesh Lokhande's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Hiteshlokhande07&theme=highcontrast&radius=10" alt="Hiteshlokhande07's Activity Graph" />
 </p>
 
 
@@ -80,10 +74,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
-
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
-</div>
 
