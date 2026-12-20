@@ -24,12 +24,12 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/Hiteshlokhande07">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hiteshlokhande07&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="Hiteshlokhande07's GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hiteshlokhande07&cache_seconds=7200&layout=compact&theme=monokai&border_radius=10" alt="Hiteshlokhande07's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=Hiteshlokhande07&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="Hiteshlokhande07's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=Hiteshlokhande07&theme=monokai&hide_border=true&cache_seconds=86400" alt="Hiteshlokhande07's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Hiteshlokhande07&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Hitesh Lokhande's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=Hiteshlokhande07&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Hitesh Lokhande's GitHub Trophies" />
 </p>
 
 
@@ -52,7 +52,7 @@
 
 <p align="center">
   <a href="https://github.com/Hiteshlokhande07">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hiteshlokhande07&langs_count=8&layout=compact&theme=highcontrast&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hiteshlokhande07&langs_count=8&layout=compact&theme=monokai&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
@@ -70,8 +70,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
 </picture>
 
