@@ -1,57 +1,77 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:4F46E5,100:0891B2&height=180&section=header&text=Hitesh%20Lokhande&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Junior%20DevOps%20Engineer&descSize=18&descColor=E0E7FF&descAlignY=58" width="100%" alt="Hitesh Lokhande - Junior DevOps Engineer" />
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1300&color=60A5FA&center=true&vCenter=true&width=520&lines=Learning+Cloud+and+DevOps;Building+with+Docker+and+Linux;Exploring+AWS+and+CI%2FCD" alt="Typing animation introducing DevOps interests" />
-</a>
-<br/>
-<a href="https://github.com/Hiteshlokhande07">
-  <img src="https://komarev.com/ghpvc/?username=Hiteshlokhande07&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile views" />
-</a>
-</div>
-👋 About Me
-Hi, I'm Hitesh Lokhande, a Junior DevOps Engineer interested in cloud computing, automation, and modern infrastructure.
-I enjoy learning by building hands-on projects and exploring how applications are deployed, connected, and maintained.
-☁️ Learning AWS and cloud infrastructure.
-🐳 Practising Docker and containerization.
-🐧 Building skills in Linux and Bash scripting.
-🔄 Exploring Git, GitHub, and CI/CD.
-🛠️ Creating practical projects to improve my DevOps skills.
-🧰 Technologies & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,git,github,jenkins,kubernetes,python,mysql,nginx&theme=light" alt="AWS, Docker, Linux, Bash, Git, GitHub, Jenkins, Kubernetes, Python, MySQL and Nginx" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Hitesh%20Lokhande&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Junior%20Devops%20Engineer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=Hiteshlokhande07">
+    <img src="https://komarev.com/ghpvc/?username=Hiteshlokhande07&label=Profile%20views&color=00FFFF&style=flat-square" alt="Hiteshlokhande07's profile views" />
+  </a>
 </p>
-🚀 Featured Projects
-Project	Description	Technologies
-Docker Task Flow	Containerized task-management application with application and database services.	Docker, Flask, PostgreSQL
-Docker StockMaster	Containerized stock-management application with database connectivity and health checks.	Docker, Flask, MySQL
-InfraWatch	DevOps practice project focused on infrastructure and monitoring concepts.	Docker, DevOps
-Explore my repositories →
-📊 GitHub Statistics
-<div align="center">
-<a href="https://github.com/Hiteshlokhande07">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hiteshlokhande07&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/Hiteshlokhande07">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hiteshlokhande07&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-</a>
-<br/>
-<img width="65%" src="https://streak-stats.demolab.com?user=Hiteshlokhande07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-<br/>
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hiteshlokhande07&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
-🤝 Connect With Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/hiteshlokhande">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hiteshlokhande2@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+
+## 📌 About Me
+- I'm a Junior DevOps Engineer passionate about AWS, Cloud Computing, and Automation. Currently exploring Docker, Linux, CI/CD, and cloud technologies while building hands-on projects and continuously expanding my skills. 🚀
+
+
+## 🧠 My Focus Areas
+- AWS Cloud Computing
+- Docker & Containerization
+- Linux Administration
+- CI/CD Automation
+- Git & GitHub
+- Shell Scripting
+- Cloud Infrastructure
+- DevOps Projects & Automation
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
   <a href="https://github.com/Hiteshlokhande07">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hiteshlokhande07&cache_seconds=7200&layout=compact&theme=monokai&border_radius=10" alt="Hiteshlokhande07's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=Hiteshlokhande07&theme=monokai&hide_border=true&cache_seconds=86400" alt="Hiteshlokhande07's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=Hiteshlokhande07&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Hitesh Lokhande's GitHub Trophies" />
+</p>
+
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/Hiteshlokhande07">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Hiteshlokhande07&langs_count=8&layout=compact&theme=monokai&border_radius=10" alt="Top Languages" />
   </a>
 </p>
-<div align="center">
-Learn • Build • Automate • Improve
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:4F46E5,100:1E3A8A&height=100&section=footer" width="100%" alt="Blue and purple footer" />
-</div>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/hiteshlokhande ">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://wa.me/917974902826">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:hiteshlokhande2@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
+
