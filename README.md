@@ -33,7 +33,7 @@
 </p>
 
 
-## 🧰 Toolbox
+## 🧰 Languages And Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,bash,git&theme=dark" alt="Languages"><br>
